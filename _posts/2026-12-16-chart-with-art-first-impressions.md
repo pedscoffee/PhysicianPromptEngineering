@@ -43,9 +43,9 @@ For all visits, if the conversation was conducted in Spanish and no interpreter 
 
 Despite a lot of experiments, I was never able to get this to work in other tools. Art identifies whether an interpreter was used, includes their name when it's given, and uses my exact wording when the visit was in Spanish and an interpreter was declined. Working through an if/then tree like that from the subjective context of a conversation transcript is a real advance in the model's intelligence and adaptability.
 
-## Teaching through Scribing
+## Teaching through scribing
 
-The scribe memory for teaching is able to successfully identify if a resident presents the case and then insert one of my teaching questions at the bottom of the Assessment and Plan.  I find this really impressive.  It is certainly an extra bell and whistle outside the my main workflow, but the fact that this works well has been something I have really enjoyed.  Since it happens automatically I have ended up using it a lot more than when I needed to trigger it by hand with Epic Text Assistant.
+The scribe memory for teaching is able to successfully identify if a resident presents the case and then insert one of my teaching questions at the bottom of the Assessment and Plan. I find this really impressive. It is certainly an extra bell and whistle outside my main workflow, but the fact that this works well has been something I have really enjoyed. Since it happens automatically I have ended up using it a lot more than when I needed to trigger it by hand with Epic Text Assistant.
 
 ## The Memories I use
 
@@ -60,10 +60,10 @@ All of my current Memories are in the [Epic Art section of the Prompt Library]({
 - Clinical pearl and Socratic question when teaching
 - Anticipatory guidance, including online safety (the one Art wrote)
 
-You'll notice many of them are similar to what was previously included as DAX custom instructions.  The major difference for me was that it took very little effort for Chart with Art to follow those custom instructions whereas previously it had required quite a bit of experimentation.
+You'll notice many of them are similar to what was previously included as DAX custom instructions. The major difference for me was that it took very little effort for Chart with Art to follow those custom instructions whereas previously it had required quite a bit of experimentation.
 
 ## Encouraging progress
 
-Making Memories has been far more intuitive than any prompting I've done before, and it has been neat to watch this technology improve so much in such a short time. If you've held off on customizing your scribe because it seemed like too much work, Chart with Art is a great place to start.  
+Making Memories has been far more intuitive than any prompting I've done before, and it has been neat to watch this technology improve so much in such a short time. If you've held off on customizing your scribe because it seemed like too much work, Chart with Art is a great place to start.
 
-Previously stating that AI scribes was the future was fueled primarily by a hope for the promise of what this technology could do, but Chart with Art actually delivers on that promise.  It will take time, but the way forward for widespread adoption seems clear at this point.
+Previously stating that AI scribes were the future was fueled primarily by a hope for the promise of what this technology could do, but Chart with Art actually delivers on that promise. It will take time, but the way forward for widespread adoption seems clear at this point.
