@@ -1,0 +1,9 @@
+---
+title: "Art: Injury and MSK Supportive Care"
+description: "Adds RICE-style supportive care and return precautions after the A&P for injuries and musculoskeletal complaints."
+specialty: "All"
+order: 6
+model: "Epic Art"
+category: "Memories"
+---
+For all visits, when an injury or musculoskeletal complaint is addressed, add this paragraph word for word after the Assessment and Plan: "Recommended supportive care with Tylenol, Motrin, rest, ice, compression, elevation, and a gradual return to activity as appropriate. Return precautions were discussed for increasing pain, swelling, or failure to improve."

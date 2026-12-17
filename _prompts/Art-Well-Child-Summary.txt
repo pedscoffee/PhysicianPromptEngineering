@@ -1,0 +1,9 @@
+---
+title: "Art: Well Child Check Summary"
+description: "Adds a standard review paragraph once after the A&P at well child checks."
+specialty: "Pediatrics"
+order: 3
+model: "Epic Art"
+category: "Memories"
+---
+For well child check, add this paragraph once word for word after the Assessment and Plan: "All forms, labs, immunizations, and patient concerns reviewed and addressed appropriately. Screening questions, past medical history, past social history, medications, and growth chart reviewed. Age-appropriate anticipatory guidance reviewed and printed in AVS. Parent questions addressed." Be sure not to duplicate.

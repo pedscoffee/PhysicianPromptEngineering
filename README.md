@@ -16,7 +16,7 @@ AI scribes capture the conversation well, but their default notes are written to
 ## What's on the site
 
 ### Prompts
-- **[Prompt Library](https://physicianpromptengineering.com/prompt-library)**: prompts organized by platform: Epic Art (Memories, coming soon), Epic Text Assistant, DAX custom instructions, and any AI assistant
+- **[Prompt Library](https://physicianpromptengineering.com/prompt-library)**: prompts organized by platform: Epic Art Memories, Epic Text Assistant, DAX custom instructions, and any AI assistant
 - **[A&P Style Guide](https://physicianpromptengineering.com/prompt-style-guide/)**: the same visit written in different A&P styles
 
 ### Learning

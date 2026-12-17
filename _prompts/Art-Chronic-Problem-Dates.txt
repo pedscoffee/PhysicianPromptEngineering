@@ -1,0 +1,9 @@
+---
+title: "Art: Dated Chronic Problem Updates"
+description: "Starts each chronic problem's assessment with the month and year so interval updates are easy to follow."
+specialty: "All"
+order: 7
+model: "Epic Art"
+category: "Memories"
+---
+For all visits, for each chronic or ongoing problem, begin that problem's assessment with the current month and year followed by a colon (for example, "November 2026:"), then the interval update. Do not do this for acute or new problems.
