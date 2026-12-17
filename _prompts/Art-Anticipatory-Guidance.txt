@@ -1,0 +1,9 @@
+---
+title: "Art: Anticipatory Guidance"
+description: "Captures anticipatory guidance at preventive visits, including online safety counseling. Art wrote this Memory itself."
+specialty: "Pediatrics"
+order: 4
+model: "Epic Art"
+category: "Memories"
+---
+For preventive established pediatric visits, document anticipatory guidance discussed during the visit, including online safety/social media or 'catfishing' counseling when it is mentioned.

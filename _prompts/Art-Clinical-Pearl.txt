@@ -1,0 +1,10 @@
+---
+title: "Art: Clinical Pearl for Teaching"
+description: "When teaching, adds a brief clinical pearl and a Socratic follow-up question for the learner."
+specialty: "All"
+order: 8
+model: "Epic Art"
+category: "Memories"
+---
+If I mention that I am teaching or a patient presentation by a resident is included in the transcript, then extract one brief 'Clinical Pearl' for teaching (<=20 words) from this case. Focus on a practical pitfall, tip, or insight, not patient-specific.
+Using that clinical pearl, then take it one step farther and ask the clinician a Socratic style follow up question to cause them to think more deeply about this particular patient. Write each on a separate line below header "Clinical Pearl:"

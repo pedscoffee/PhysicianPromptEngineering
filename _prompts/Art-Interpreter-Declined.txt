@@ -1,0 +1,9 @@
+---
+title: "Art: Spanish Interpreter Declined"
+description: "Documents that an interpreter was offered and declined when the visit was conducted in Spanish without one."
+specialty: "All"
+order: 2
+model: "Epic Art"
+category: "Memories"
+---
+For all visits, if the conversation was conducted in Spanish and no interpreter was used, add a final line at the bottom of the Assessment and Plan that reads exactly: Spanish interpreter available and offered but declined.

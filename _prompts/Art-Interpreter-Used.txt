@@ -1,0 +1,11 @@
+---
+title: "Art: Interpreter Used"
+description: "Adds an interpreter line, with the interpreter's name when given, to the end of the A&P."
+specialty: "All"
+order: 1
+model: "Epic Art"
+category: "Memories"
+---
+For all visits, if an interpreter was used during the visit, add a final line at the bottom of the Assessment and Plan that reads: Interpreter: ***
+
+If the interpreter's name is provided, then please write the interpreter's name instead of the ***.

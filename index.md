@@ -61,12 +61,12 @@ redirect_from:
   <div class="container">
     <div class="card" style="max-width: 800px; margin: 0 auto; border: 2px solid var(--color-primary);">
       <div class="card-body" style="text-align: center; padding: var(--space-8);">
-        <p class="text-sm text-secondary" style="text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: var(--space-2);">Coming soon</p>
-        <h2 class="mb-4">Charting with Epic Art and Memories</h2>
-        <p class="text-lg text-secondary mb-6">A first-hand look at Epic's ambient scribe and its Memories, plus how they differ from the editor prompts in the library.</p>
+        <p class="text-sm text-secondary" style="text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: var(--space-2);">New in Notes</p>
+        <h2 class="mb-4">Chart with Art: First Impressions</h2>
+        <p class="text-lg text-secondary mb-6">Epic's ambient scribe makes good prompting easy for busy clinicians. What impressed me, plus the Memories I use every day.</p>
         <div class="hero-cta">
-          <a href="{{ site.baseurl }}/notes/" class="btn btn-primary">Read the Notes</a>
-          <a href="{{ site.baseurl }}/prompt-library#platform-epic-art" class="btn btn-outline">Memories in the Library</a>
+          <a href="{{ site.baseurl }}{% post_url 2026-12-16-chart-with-art-first-impressions %}" class="btn btn-primary">Read the Post</a>
+          <a href="{{ site.baseurl }}/prompt-library#platform-epic-art" class="btn btn-outline">Copy the Memories</a>
         </div>
       </div>
     </div>

@@ -1,0 +1,9 @@
+---
+title: "Art: Acute Illness Supportive Care"
+description: "Adds supportive care and return precautions after the A&P for acute illness visits."
+specialty: "Pediatrics"
+order: 5
+model: "Epic Art"
+category: "Memories"
+---
+For any acute illness, add this paragraph word for word after the Assessment and Plan: "Recommended supportive care with OTC medications as needed with an emphasis on hydration. Return precautions given including increasing pain, worsening fever, dehydration, new symptoms, prolonged symptoms, worsening symptoms, and other concerns. Caregiver expressed understanding and agreement with treatment plan."

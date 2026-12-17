@@ -168,7 +168,7 @@ description: A library of clinical AI prompts organized by platform (Epic Art Me
         <h2 class="platform-heading">{{ platform }}</h2>
         {%- case platform -%}
           {%- when "Epic Art" -%}
-          <p class="text-secondary">Memories are Epic's name for the standing instructions you give Art, its ambient AI scribe. Instead of reformatting a finished note, they shape the draft as Art writes it.</p>
+          <p class="text-secondary">Memories are Epic's name for the standing instructions you give Art, its ambient AI scribe. Instead of reformatting a finished note, they shape the draft as Art writes it. Read <a href="{{ site.baseurl }}{% post_url 2026-12-16-chart-with-art-first-impressions %}">Chart with Art: First Impressions</a> for how I use them.</p>
           {%- when "Epic Text Assistant" -%}
           <p class="text-secondary">Prompts for Epic's in-chart AI text generation. Run them on a section of a note, such as the A&amp;P, after the scribe has drafted it.</p>
           {%- when "DAX Custom Instructions" -%}
@@ -186,7 +186,7 @@ description: A library of clinical AI prompts organized by platform (Epic Art Me
           </div>
           <div class="card-body">
             <p>I'm writing up my first experience with Art and how Memories differ from the editor prompts in this library. Example Memories will be added here.</p>
-            <p><a href="{{ '/notes/' | relative_url }}">Read the Chart with Art notes &rarr;</a></p>
+            <p><a href="{{ '/notes/' | relative_url }}">Read the notes &rarr;</a></p>
           </div>
         </div>
         {%- endif -%}
